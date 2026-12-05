@@ -52,5 +52,4 @@ next-env.d.ts
 # GEMINI_API_KEY, NVIDIA_API_KEY, OPENROUTER_API_KEY are set via environment variables in production
 
 # DOCS & skills (these are source-of-truth; keep under version control)
-docs/
 .opencode/skills/
